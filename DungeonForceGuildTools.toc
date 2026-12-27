@@ -1,0 +1,14 @@
+
+## Interface: 16001
+## Version: 1.0
+## Author: Oysi
+
+## Title: Dungeon Force Guild Tools
+## Notes: Dungeon Force Guild Tools
+
+## DefaultState: enabled
+## RequiredDeps:
+
+## SavedVariables:
+
+DungeonForceGuildTools.xml

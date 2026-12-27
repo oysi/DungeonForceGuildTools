@@ -1,0 +1,20 @@
+
+<ui>
+	<!-- core -->
+	<script file="src/utils.lua" />
+	
+	<!-- classes -->
+	<script file="src/classes/Module.lua" />
+	<script file="src/classes/Command.lua" />
+	<script file="src/classes/Message.lua" />
+	
+	<!-- commands -->
+	<script file="src/commands/test.lua" />
+	<script file="src/commands/onyxia.lua" />
+	<script file="src/commands/ubrs.lua" />
+	<script file="src/commands/rep.lua" />
+	<script file="src/commands/quest.lua" />
+	
+	<!-- main -->
+	<script file="DungeonForceGuildTools.lua" />
+</ui>
