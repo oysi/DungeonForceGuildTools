@@ -9,7 +9,6 @@
 	<script file="src/classes/Message.lua" />
 	
 	<!-- commands -->
-	<script file="src/commands/test.lua" />
 	<script file="src/commands/onyxia.lua" />
 	<script file="src/commands/ubrs.lua" />
 	<script file="src/commands/rep.lua" />
