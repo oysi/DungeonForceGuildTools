@@ -1,6 +1,6 @@
 # DungeonForceGuildTools
 
-This is an addon for Dungeon Force guild in WOW FOREVER
+This is an addon for Dungeon Force guild in WOW FOREVER.
 
 Commands:
 * onyxia
